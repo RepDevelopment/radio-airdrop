@@ -1,4 +1,4 @@
-# airdrop
+# radio airdrop
 
 <img src="media/clip.webp" width="100%">
 
