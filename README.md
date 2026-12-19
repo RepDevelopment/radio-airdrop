@@ -4,6 +4,8 @@
 
 a plane drops a crate every 15-20 min with parachute, u can also call it with a radio: find the pilot frequency, ask for it and it falls near u.
 
+[full video](https://youtu.be/W2aSq_iGIy4)
+
 the hard part is the spot. the server raycasts down skipping invisible parts, checks the floor is flat around, its not water, and its not on top of something compared to the ring around, so the crate dont land on a roof or in a lake.
 
 ### asking by radio
